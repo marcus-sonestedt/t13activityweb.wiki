@@ -1,3 +1,5 @@
+Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
+
 - Avbokningsgodkännade - smäller om telefonnummer saknas SMS
 - Avbokingar visar inte vem som är bokad!
 - Email-verifiering visar fel mailaddress!
