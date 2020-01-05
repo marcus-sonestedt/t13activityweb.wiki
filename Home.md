@@ -4,10 +4,11 @@
 
 Things to think about for the future
 
-### Other
+### User interface issues
 
 * Split 'my activities' / 'upcoming events' into two pages
 * Add a way to show events 101-200 and beyound (currently showing first 100 from today)
+* FAQ styling needs some love
 
 ### Performance issues
 
