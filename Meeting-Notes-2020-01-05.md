@@ -3,13 +3,13 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 - Avbokningsgodkännade - smäller om telefonnummer saknas SMS
 - Avbokingar visar inte vem som är bokad!
 - Email-verifiering visar fel mailaddress!
-- Allmän startinfo på startsidan
+- Allmän startinfo på startsidan, Öhlund skickar text till Marcus
 - första siffran på avbokingar skall visa obesvarade avbokningar
 - tooltips hamnar bakom kalneder/tabell vy -... och utanför skärm vid mobiläge
 - editera inställningar (max bokbart, datum) via admin gränssnittet
 - lägg till tidigast bokningsbara datum per aktivitet
 
-- notifiera alla två dagar innan via sms/mail
+- notifiera alla två dagar innan via sms/mail - task upplagd - behöver testas!
 
 - filterra uppgiftsvyn i admin
 - visa "aktivitetskoordinator" i UI  .. 
