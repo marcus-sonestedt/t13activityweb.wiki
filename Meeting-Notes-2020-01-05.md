@@ -17,8 +17,6 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 - [ ] fixa så filer fungerar på händelser mm
 
-- [ ] vid bokning, återgå automatiskt till "mina uppgifter" och highlighta uppgiften litegrann
-
 - [ ] visa antalet bokade/utförda aktiviteter (för nuvarande år) i admin-medlems vyn
 - [ ] visa bokade aktivteter för nuvarande år på medlemmen
 
@@ -39,3 +37,4 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 - [x] notifiera alla två dagar innan via sms/mail - task upplagd - behöver testas!
 - [x] filtrera uppgiftsvyn i admin
 - [x] ta bort begränsning om att admin inte kan avboka sig själva
+- [x] vid bokning, återgå automatiskt till "mina uppgifter" och highlighta uppgiften litegrann
