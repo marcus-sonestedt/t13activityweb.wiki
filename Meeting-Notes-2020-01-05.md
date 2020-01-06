@@ -4,7 +4,7 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] Avbokningsgodkännade - smäller om telefonnummer saknas SMS
+- [ ] Avbokningsgodkännade - smäller om telefonnummer saknas i SMS hantering
 - [ ] Allmän startinfo på startsidan, Öhlund skickar text till Marcus
 - [ ] editera inställningar (max bokbart, datum) via admin gränssnittet
 - [ ] lägg till tidigast bokningsbara datum per aktivitet
@@ -17,9 +17,6 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 - [ ] fixa så filer fungerar på händelser mm
 
-- [ ] visa antalet bokade/utförda aktiviteter (för nuvarande år) i admin-medlems vyn
-- [ ] visa bokade aktivteter för nuvarande år på medlemmen
-
 - [ ] bekräfta guldkort utlämnnat flagga i admin-gui:t -> guldkortsnummer
    - [ ] påverkar avbokningsförfarande, kanske.. visa tydligt i guit
 
@@ -30,6 +27,9 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 # Fixade punkter
 
+
+- [x] visa antalet bokade/utförda aktiviteter (för nuvarande år) i admin-medlems vyn
+- [x] visa bokade aktivteter för nuvarande år på medlemmen
 - [x] Email-verifiering visar fel mailaddress!
 - [x] tooltips hamnar bakom kanender/tabell vy -... och utanför skärm vid mobiläge
 - [x] Avbokningar visar inte vem som är bokad!
