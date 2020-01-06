@@ -5,15 +5,14 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 ## Att åtgärda
 
 - [ ] Avbokningsgodkännade - smäller om telefonnummer saknas SMS
-- [x] Email-verifiering visar fel mailaddress!
 - [ ] Allmän startinfo på startsidan, Öhlund skickar text till Marcus
-- [x] tooltips hamnar bakom kanender/tabell vy -... och utanför skärm vid mobiläge
 - [ ] editera inställningar (max bokbart, datum) via admin gränssnittet
 - [ ] lägg till tidigast bokningsbara datum per aktivitet
 
+
 - [x] visa "aktivitetskoordinator" i UI  .. 
-  - [ ] inkludera i SMS
-  - [ ] notifiera denne vid avbokingsförfrågningar på eventet
+  - [ ] inkludera i SMS meddelanden
+  - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
   - [ ] sätt ev. någon som 'standardkoordinator' per aktivivitetstyp
 
 - [ ] fixa så filer fungerar på händelser mm
@@ -33,6 +32,8 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 # Fixade punkter
 
+- [x] Email-verifiering visar fel mailaddress!
+- [x] tooltips hamnar bakom kanender/tabell vy -... och utanför skärm vid mobiläge
 - [x] Avbokningar visar inte vem som är bokad!
 - [x] första siffran på avbokingar skall visa obesvarade avbokningar
 - [x] notifiera alla två dagar innan via sms/mail - task upplagd - behöver testas!
