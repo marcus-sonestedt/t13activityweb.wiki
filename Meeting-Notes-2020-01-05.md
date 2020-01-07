@@ -4,8 +4,6 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] Avbokningsgodkännade - smäller om telefonnummer saknas i SMS hantering
-- [ ] Allmän startinfo på startsidan, Öhlund skickar text till Marcus
 - [ ] editera inställningar (max bokbart, datum) via admin gränssnittet
 - [ ] lägg till tidigast bokningsbara datum per aktivitet
 
@@ -17,16 +15,23 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 - [ ] fixa så filer fungerar på händelser mm
 
-- [ ] bekräfta guldkort utlämnnat flagga i admin-gui:t -> guldkortsnummer
-   - [ ] påverkar avbokningsförfarande, kanske.. visa tydligt i guit
 
 - [ ] släpp in fler på externa tjänster 
 - [ ] flytta bet till klubbens kreditkort
 
-- [ ] krash vid manipulering av "ADR approved" fält från admin
+- [ ] utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det?
+
+
+# Under observation
+
+- [ ] krash vid manipulering av "ADR approved" fält från admin -- tog bort datamodell-begräsning
+- [ ] Avbokningsgodkännade - smäller om telefonnummer saknas i SMS hantering --- mitigerat?
+- [ ] Allmän startinfo på startsidan, Öhlund skickar text till Marcus --- går att ändra i admin nu, saknar text
+
 
 # Fixade punkter
 
+- [x] bekräfta guldkort utlämnnat flagga i admin-gui:t -> guldkortsnummer
 
 - [x] visa antalet bokade/utförda aktiviteter (för nuvarande år) i admin-medlems vyn
 - [x] visa bokade aktivteter för nuvarande år på medlemmen
