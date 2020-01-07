@@ -4,9 +4,7 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] editera inställningar (max bokbart, datum) via admin gränssnittet
-- [ ] lägg till tidigast bokningsbara datum per aktivitet
-
+- [ ] editera inställningar (min bok antal, datum) via admin gränssnittet
 
 - [x] visa "aktivitetskoordinator" i UI  .. 
   - [ ] inkludera i SMS meddelanden
@@ -14,7 +12,6 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
   - [ ] sätt ev. någon som 'standardkoordinator' per aktivivitetstyp
 
 - [ ] fixa så filer fungerar på händelser mm
-
 
 - [ ] släpp in fler på externa tjänster 
 - [ ] flytta bet till klubbens kreditkort
@@ -27,7 +24,7 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 - [ ] krash vid manipulering av "ADR approved" fält från admin -- tog bort datamodell-begräsning
 - [ ] Avbokningsgodkännade - smäller om telefonnummer saknas i SMS hantering --- mitigerat?
 - [ ] Allmän startinfo på startsidan, Öhlund skickar text till Marcus --- går att ändra i admin nu, saknar text
-
+- [ ] lägg till tidigast bokningsbara datum per aktivitet
 
 # Fixade punkter
 
