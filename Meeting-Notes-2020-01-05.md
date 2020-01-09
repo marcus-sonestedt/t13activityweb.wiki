@@ -11,7 +11,7 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
   - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
   - [ ] sätt ev. någon som 'standardkoordinator' per aktivivitetstyp
 
-- [ ] fixa så filer fungerar på händelser mm
+- [ ] fixa så filer fungerar på händelser mm #41
 
 - [ ] släpp in fler på externa tjänster 
 - [ ] flytta bet till klubbens kreditkort
