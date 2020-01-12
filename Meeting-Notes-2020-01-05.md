@@ -4,11 +4,10 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] editera inställningar (minsta bokad vikt) via admin gränssnittet
 - [ ] utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det?
 
-- [x] visa "aktivitetskoordinator" i UI  .. 
-  - [ ] inkludera i SMS meddelanden
+- [x] visa "aktivitetskoordinator" i UI  
+  - [ ] inkludera i SMS meddelanden till medlemmar #43
   - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
 
 
@@ -18,6 +17,7 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 - [ ] flytta bet till klubbens kreditkort
 - [ ] styr om domänen
 - [ ] fixa så filer fungerar på händelser mm #41
+- [ ] editera inställningar (minsta bokad vikt) via admin gränssnittet #42
 
 # Under observation
 
