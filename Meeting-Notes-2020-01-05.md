@@ -4,9 +4,9 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] #45 utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det? 
-- [ ] #43 inkludera koordinator i SMS meddelanden till medlemmar 
-- [ ] #44 notifiera koordinator vid avbokningshändelser på aktiviteten 
+- [ ] [#45](https://github.com/marcusl/t13activityweb/issues/45) utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det? 
+- [ ] [#43](https://github.com/marcusl/t13activityweb/issues/43) inkludera koordinator i SMS meddelanden till medlemmar 
+- [ ] [#44](https://github.com/marcusl/t13activityweb/issues/44) notifiera koordinator vid avbokningshändelser på aktiviteten 
 
 
 ## Större puckar
