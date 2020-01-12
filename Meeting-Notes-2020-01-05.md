@@ -11,13 +11,13 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
   - [ ] inkludera i SMS meddelanden
   - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
 
-- [ ] fixa så filer fungerar på händelser mm #41
 
 ## Större puckar
 
 - [ ] släpp in fler på externa tjänster  (har bjudit in Klintell till Twilio)
 - [ ] flytta bet till klubbens kreditkort
 - [ ] styr om domänen
+- [ ] fixa så filer fungerar på händelser mm #41
 
 # Under observation
 
