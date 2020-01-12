@@ -4,20 +4,20 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] editera inställningar (min bok antal, datum) via admin gränssnittet
+- [ ] editera inställningar (minsta bokad vikt) via admin gränssnittet
+- [ ] utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det?
 
 - [x] visa "aktivitetskoordinator" i UI  .. 
   - [ ] inkludera i SMS meddelanden
   - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
-  - [ ] sätt ev. någon som 'standardkoordinator' per aktivivitetstyp
 
 - [ ] fixa så filer fungerar på händelser mm #41
 
-- [ ] släpp in fler på externa tjänster 
+## Större puckar
+
+- [ ] släpp in fler på externa tjänster  (har bjudit in Klintell till Twilio)
 - [ ] flytta bet till klubbens kreditkort
-
-- [ ] utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det?
-
+- [ ] styr om domänen
 
 # Under observation
 
