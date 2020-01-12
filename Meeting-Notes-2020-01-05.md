@@ -4,11 +4,9 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 ## Att åtgärda
 
-- [ ] utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det?
-
-- [x] visa "aktivitetskoordinator" i UI  
-  - [ ] inkludera i SMS meddelanden till medlemmar #43
-  - [ ] notifiera denne vid avbokingsförfrågningar på aktiviteten
+- [ ] #45 utlämnat guldkort påverkar avbokningsförfarande, kanske.. visa tydligt i guit. Tillåt avbokningar innan man fått det? 
+- [ ] #43 inkludera koordinator i SMS meddelanden till medlemmar 
+- [ ] #44 notifiera koordinator vid avbokningshändelser på aktiviteten 
 
 
 ## Större puckar
@@ -28,8 +26,8 @@ Närvarande: Anders Öhlund, Lars Klintell, Marcus Sonestedt
 
 # Fixade punkter
 
+- [x] visa "aktivitetskoordinator" i UI
 - [x] bekräfta guldkort utlämnnat flagga i admin-gui:t -> guldkortsnummer
-
 - [x] visa antalet bokade/utförda aktiviteter (för nuvarande år) i admin-medlems vyn
 - [x] visa bokade aktivteter för nuvarande år på medlemmen
 - [x] Email-verifiering visar fel mailaddress!
