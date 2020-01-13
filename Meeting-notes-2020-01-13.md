@@ -21,5 +21,9 @@
 * visa perks per uppgiftstyp vid bokning (mat, gokart, pengar)
 
 * genomgång med Peter/Henrik
+* kräv verifiering av allt innan man kan hämta ut guldkort
+* tydligt visa för 
+
+* gokartskola steg 1 - lärare -> vikt 5 -> hela året ... Ozzy!
 
 * domänen! -> binero -> Klintell kollar.
