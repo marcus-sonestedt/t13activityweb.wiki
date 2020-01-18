@@ -4,7 +4,7 @@
 * tillåt alla sorts avbokningar innan man hämta ut guldkort
 * Tydliggör process runt bokningar, avbokningar och byte, länka från startstidan
 * lägg till process runt kompis - "boka kompis"
- * med dialogruta för kontaktinfo till kompis! -> under utveckling
+ * med dialogruta för kontaktinfo till kompis! ** under utveckling **
 * lägg till veckodag på träningsveckor
 * genomgång med Peter/Henrik
 * tydligt visa utlämningsstatus för kansliet
