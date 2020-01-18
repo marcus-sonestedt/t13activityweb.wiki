@@ -1,8 +1,7 @@
-# att göra:
+# Att göra
 
 * fixa signup, lägg till GDPR notis där.. 
 * tillåt alla sorts avbokningar innan man hämta ut guldkort
-
 * lägg till process runt kompis - "boka kompis" **PÅGÅR**
 * lägg till veckodag på träningsveckor
 * genomgång med Peter/Henrik
