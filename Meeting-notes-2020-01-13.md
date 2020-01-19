@@ -1,6 +1,6 @@
 # Att göra
 
-* tillåt alla sorts avbokningar innan man hämta ut guldkort
+
 * lägg till process runt kompis - "boka kompis" **PÅGÅR**
 * lägg till veckodag på träningsveckor
 * genomgång med Peter/Henrik
@@ -9,6 +9,7 @@
 
 # Fixat:
 
+* tillåt alla sorts avbokningar innan man hämtat ut sitt guldkort
 * fixa signup, lägg till GDPR notis där.. 
 * Tydliggör process runt bokningar, avbokningar och byte, länka från startsidan
 * gokartskola steg 1 - lärare -> vikt 5 -> hela året ... Ozzy!
