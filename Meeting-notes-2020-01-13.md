@@ -1,6 +1,5 @@
 # Att göra
 
-* fixa signup, lägg till GDPR notis där.. 
 * tillåt alla sorts avbokningar innan man hämta ut guldkort
 * lägg till process runt kompis - "boka kompis" **PÅGÅR**
 * lägg till veckodag på träningsveckor
@@ -10,6 +9,7 @@
 
 # Fixat:
 
+* fixa signup, lägg till GDPR notis där.. 
 * Tydliggör process runt bokningar, avbokningar och byte, länka från startsidan
 * gokartskola steg 1 - lärare -> vikt 5 -> hela året ... Ozzy!
 * kräv verifiering av allt innan man kan hämta ut guldkort *klart*
