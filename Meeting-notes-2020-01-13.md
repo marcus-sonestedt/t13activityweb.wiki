@@ -4,11 +4,11 @@
 * lägg till process runt kompis - "boka kompis" **PÅGÅR**
 * lägg till veckodag på träningsveckor
 * genomgång med Peter/Henrik
-* tydligt visa utlämningsstatus för kansliet
 * domänen! -> binero -> Klintell kollar.
 
 # Fixat:
 
+* tydligt visa utlämningsstatus för kansliet
 * tillåt alla sorts avbokningar innan man hämtat ut sitt guldkort
 * fixa signup, lägg till GDPR notis där.. 
 * Tydliggör process runt bokningar, avbokningar och byte, länka från startsidan
